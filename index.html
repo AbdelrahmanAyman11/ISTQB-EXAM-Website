@@ -22,9 +22,9 @@ body {
 
 h2 {
   color: white;
-  margin-bottom: 20px;
+  margin-bottom: 15px;
   text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
-  font-size: 2.5em;
+  font-size: 2em;
   animation: slideDown 0.6s ease-out;
 }
 
@@ -34,22 +34,22 @@ h3 {
 }
 
 #timer {
-  font-size: 2em;
+  font-size: 1.5em;
   background: rgba(255,255,255,0.2);
-  padding: 15px 30px;
+  padding: 10px 20px;
   border-radius: 50px;
   backdrop-filter: blur(10px);
   display: inline-block;
-  margin-bottom: 20px;
+  margin-bottom: 15px;
   animation: pulse 2s infinite;
 }
 
 #quiz-container {
-  margin-top: 30px;
+  margin-top: 15px;
   background: white;
-  padding: 30px;
-  border-radius: 15px;
-  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
   animation: fadeIn 0.5s ease-out;
   max-width: 600px;
   margin-left: auto;
@@ -58,8 +58,9 @@ h3 {
 
 #question {
   color: #333;
-  margin-bottom: 20px;
-  font-size: 1.3em;
+  margin-bottom: 15px;
+  font-size: 1.1em;
+  line-height: 1.4;
 }
 
 #answers {
@@ -69,13 +70,14 @@ h3 {
 
 #answers label {
   display: block;
-  margin: 12px 0;
+  margin: 8px 0;
   cursor: pointer;
-  padding: 12px 15px;
-  border-radius: 8px;
+  padding: 10px 12px;
+  border-radius: 6px;
   background: #f5f5f5;
   transition: all 0.3s ease;
-  border-left: 4px solid #722f37;
+  border-left: 3px solid #722f37;
+  font-size: 0.95em;
 }
 
 #answers label:hover {
@@ -119,16 +121,16 @@ h3 {
 }
 
 button {
-  margin: 10px 5px;
-  padding: 12px 25px;
+  margin: 6px 4px;
+  padding: 10px 18px;
   cursor: pointer;
   border: none;
-  border-radius: 8px;
-  font-size: 1em;
+  border-radius: 6px;
+  font-size: 0.9em;
   font-weight: bold;
   transition: all 0.3s ease;
   color: white;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
 }
 
 button:hover {
@@ -202,10 +204,11 @@ button[onclick="togglePreview()"] {
 
 .review-container {
   background: white;
-  padding: 30px;
-  border-radius: 15px;
-  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
-  max-width: 700px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  max-width: 90%;
+  max-width: min(90%, 700px);
   margin-left: auto;
   margin-right: auto;
   text-align: left;
@@ -257,10 +260,11 @@ button[onclick="togglePreview()"] {
 
 .score-container {
   background: white;
-  padding: 40px;
-  border-radius: 15px;
-  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
-  max-width: 500px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  max-width: 90%;
+  max-width: min(90%, 500px);
   margin-left: auto;
   margin-right: auto;
 }
@@ -280,14 +284,190 @@ button[onclick="togglePreview()"] {
 
 #question-image {
   max-width: 95%;
-  max-height: 500px;
-  min-height: 250px;
-  margin: 20px auto;
-  border-radius: 12px;
-  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  max-height: 350px;
+  min-height: auto;
+  margin: 10px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
   object-fit: contain;
   display: block;
   border: 2px solid #a84d52;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  h2 {
+    font-size: 1.6em;
+    margin-bottom: 10px;
+  }
+
+  #timer {
+    font-size: 1.2em;
+    padding: 8px 15px;
+    margin-bottom: 10px;
+  }
+
+  #quiz-container {
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+  }
+
+  #question {
+    font-size: 1em;
+    margin-bottom: 12px;
+  }
+
+  #answers label {
+    margin: 6px 0;
+    padding: 8px 10px;
+    font-size: 0.9em;
+  }
+
+  button {
+    margin: 5px 3px;
+    padding: 8px 12px;
+    font-size: 0.85em;
+  }
+
+  .buttons-container {
+    gap: 5px;
+  }
+
+  .review-item {
+    padding: 12px;
+    margin: 10px 0;
+  }
+
+  .score-container h2 {
+    font-size: 1.4em;
+  }
+
+  .score-display {
+    font-size: 2em;
+  }
+
+  .buttons-container {
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 8px;
+  }
+
+  h2 {
+    font-size: 1.3em;
+    margin-bottom: 8px;
+  }
+
+  h3 {
+    font-size: 0.95em;
+  }
+
+  #timer {
+    font-size: 1em;
+    padding: 6px 12px;
+    margin-bottom: 8px;
+  }
+
+  #quiz-container {
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 8px;
+  }
+
+  #question {
+    font-size: 0.95em;
+    margin-bottom: 10px;
+    line-height: 1.35;
+  }
+
+  #answers {
+    margin: 10px 0;
+  }
+
+  #answers label {
+    margin: 5px 0;
+    padding: 7px 8px;
+    font-size: 0.85em;
+    border-left: 2px solid #722f37;
+  }
+
+  #progress-container {
+    height: 8px;
+    margin-top: 12px;
+  }
+
+  button {
+    margin: 4px 2px;
+    padding: 7px 10px;
+    font-size: 0.78em;
+    display: inline-block;
+    width: auto;
+    max-width: calc(50% - 4px);
+  }
+
+  .buttons-container {
+    gap: 3px;
+  }
+
+  .review-container {
+    padding: 12px;
+  }
+
+  .review-item {
+    padding: 10px;
+    margin: 8px 0;
+    border-left: 3px solid #722f37;
+  }
+
+  .review-item b {
+    display: block;
+    margin-bottom: 5px;
+  }
+
+  .score-container {
+    padding: 20px 12px;
+  }
+
+  .score-container h2 {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+  }
+
+  .score-display {
+    font-size: 1.8em;
+    margin: 10px 0;
+  }
+
+  #question-image {
+    max-width: 100%;
+    max-height: 250px;
+    margin: 8px auto;
+  }
+}
+
+/* Landscape mode */
+@media (max-width: 768px) and (orientation: landscape) {
+  body {
+    padding: 5px;
+  }
+
+  #quiz-container {
+    margin-top: 5px;
+    padding: 10px;
+  }
+
+  button {
+    padding: 6px 8px;
+    font-size: 0.8em;
+  }
 }
 </style>
 
